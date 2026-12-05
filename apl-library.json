@@ -1,0 +1,20 @@
+{
+  "name": "pyzabbix",
+  "package": "pyzabbix",
+  "version": "1.0.0",
+  "title": "مكتبة pyzabbix — مكتبة pyzabbix للغة APL للغة APL",
+  "description": "مكتبة pyzabbix للغة APL. كلمات عربية للغة APL تلف حزمة pyzabbix.",
+  "entry": "pyzabbix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyzabbix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyzabbix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyzabbix"
+}
